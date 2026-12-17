@@ -29,6 +29,7 @@ Currently exploring ways to combine programming with cybersecurity through secur
 
 | Project | Description |
 | :--- | :--- |
+| [**Cyber Tool Box**](https://github.com/macaronillii/ctb-app) | A team cybersecurity project with controlled file sharing, hashing tools, URL risk checks, and video demos. |
 | 🛡️ **Intrusion Detection System** | A C-based intrusion detection project with a web interface. |
 | 🔐 **Password Strength Checker** | A tool for evaluating password strength. |
 | 🛒 **Auction Web Application** | An online auction platform with user authentication and database integration. |
