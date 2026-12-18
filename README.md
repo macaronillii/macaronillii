@@ -25,11 +25,12 @@ I enjoy building applications, exploring how systems work, and learning how to i
 
 Currently exploring ways to combine programming with cybersecurity through security automation and digital forensics.
 
-### 🚀 Selected Projects
+### 📌 Selected Projects
 
 | Project | Description |
 | :--- | :--- |
 | [**Cyber Tool Box**](https://github.com/macaronillii/ctb-app) | A team cybersecurity project with controlled file sharing, hashing tools, URL risk checks, and video demos. |
+| [**Smart Attendance IoT**](https://github.com/macaronillii/smart-attendance-iot) | An IoT-based attendance system using ESP32, BLE, QR Code and Firebase, with a web dashboard and report export. |
 | 🛡️ **Intrusion Detection System** | A C-based intrusion detection project with a web interface. |
 | 🔐 **Password Strength Checker** | A tool for evaluating password strength. |
 | 🛒 **Auction Web Application** | An online auction platform with user authentication and database integration. |
