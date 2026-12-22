@@ -33,7 +33,7 @@ Currently exploring ways to combine programming with cybersecurity through secur
 | [**Smart Attendance IoT**](https://github.com/macaronillii/smart-attendance-iot) | An IoT-based attendance system using ESP32, BLE, QR Code and Firebase, with a web dashboard and report export. |
 | 🛡️ **Intrusion Detection System** | A C-based intrusion detection project with a web interface. |
 | 🔐 **Password Strength Checker** | A tool for evaluating password strength. |
-| 🛒 **Auction Web Application** | An online auction platform with user authentication and database integration. |
+| [**🛒 Auction Web Application**](https://github.com/macaronillii/Auction-webb) | A frontend auction prototype with product listings, simulated sign-in and bidding, and a mock checkout flow. |
 
 ### 🧩 Technologies I've Worked With
 
